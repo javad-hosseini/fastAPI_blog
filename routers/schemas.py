@@ -40,7 +40,7 @@ class PostDisplay(BaseModel):
     creator : str
 
     # Date and time when the post was created
-    timestamp = datetime
+    timestamp : datetime
 
     class Config:
         # Convert SQLAlchemy ORM objects into API-friendly responses

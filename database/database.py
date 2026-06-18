@@ -36,7 +36,7 @@ Base = declarative_base()
 
 # Dependency function for FastAPI
 # Creates a database session for each request
-# and makes sure it gets closed afterwards
+# and makes sure it gets closed after wards
 def get_db():
 
     # Open a new database session
