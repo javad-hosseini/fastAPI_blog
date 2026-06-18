@@ -15,7 +15,7 @@ class DBPost(Base):
     id = Column(Integer, primary_key=True, index=True)
 
     # URL of the post image
-    image_URL = Column(String)
+    image_url = Column(String)
 
     # Title of the blog post
     title = Column(String)

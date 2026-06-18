@@ -19,7 +19,7 @@ def create(db: Session, request: PostBase) -> DBPost:
     new_post = DBPost(
 
         # Copy the image URL from the request
-        image_URL=request.image_URL,
+        image_url=request.image_url,
 
         # Copy the title from the request
         title=request.title,

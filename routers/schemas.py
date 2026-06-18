@@ -1,5 +1,5 @@
 # Import Pydantic's base model for request and response validation
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 # Import datetime for timestamp fields
 from datetime import datetime
@@ -9,7 +9,7 @@ from datetime import datetime
 class PostBase(BaseModel):
 
     # URL pointing to the blog image
-    image_URL : str
+    image_url : str = Field(alias="image_url")
 
     # Blog post title
     title : str
@@ -28,7 +28,7 @@ class PostDisplay(BaseModel):
     id : int
 
     # URL of the blog image
-    image_URL : str
+    image_url : str
 
     # Blog title
     title : str
