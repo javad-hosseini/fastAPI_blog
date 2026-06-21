@@ -2,3 +2,6 @@ venv
 __pycache__
 diagram1.md
 images
+.idea
+blogs_api_mini_project.db
+diagram1.md
