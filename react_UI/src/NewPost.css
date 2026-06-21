@@ -1,0 +1,128 @@
+/* ── New post form ── */
+.newpost_content {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Shared input/textarea styles ── */
+.newpost_content input[type="text"],
+.newpost_content textarea {
+  width: 100%;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  padding: 12px 16px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  resize: none;
+}
+
+.newpost_content input[type="text"]::placeholder,
+.newpost_content textarea::placeholder {
+  color: var(--muted);
+}
+
+.newpost_content input[type="text"]:focus,
+.newpost_content textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+/* ── Title input — bigger ── */
+.newpost_title_input {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 20px !important;
+}
+
+/* ── File upload ── */
+.newpost_image {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.newpost_image label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  cursor: pointer;
+  border: 1px dashed var(--accent);
+  border-radius: var(--radius);
+  padding: 10px 18px;
+  transition: background-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.newpost_image label:hover {
+  background-color: var(--accent-dim);
+}
+
+.newpost_image input[type="file"] {
+  display: none;
+}
+
+.file_name {
+  font-size: 12px;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Row for creator + title ── */
+.newpost_row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px;
+}
+
+/* ── Submit button ── */
+.create_button {
+  align-self: flex-end;
+  background-color: var(--accent);
+  color: #0E1117;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: var(--radius);
+  padding: 12px 32px;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.create_button:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.create_button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  .newpost_content {
+    padding: 20px;
+  }
+
+  .newpost_row {
+    grid-template-columns: 1fr;
+  }
+
+  .create_button {
+    width: 100%;
+    text-align: center;
+  }
+}

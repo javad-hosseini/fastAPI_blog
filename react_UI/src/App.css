@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg: #0E1117;
+  --surface: #161B27;
+  --surface-hover: #1D2335;
+  --border: #252D42;
+  --accent: #D4A843;
+  --accent-dim: rgba(212, 168, 67, 0.12);
+  --text: #EAE6DE;
+  --muted: #7A8099;
+  --danger: #C94040;
+  --danger-dim: rgba(201, 64, 64, 0.1);
+  --radius: 4px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+/* ── Header ── */
+.blog_header {
+  border-bottom: 1px solid var(--border);
+  padding: 48px 24px 32px;
+  text-align: center;
+  position: relative;
+}
+
+.blog_header::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--accent);
+  margin: 20px auto 0;
+}
+
+.blog_title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 7vw, 80px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: var(--text);
+  line-height: 1;
+}
+
+.blog_tagline {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* ── Post feed ── */
+.app_posts {
+  max-width: 860px;
+  margin: 56px auto 0;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ── New post section ── */
+.new_post {
+  max-width: 860px;
+  margin: 56px auto 0;
+  padding: 0 24px;
+}
+
+.new_post_heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.new_post_heading::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 22px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ── Empty state ── */
+.posts_empty {
+  text-align: center;
+  padding: 80px 0;
+  color: var(--muted);
+}
+
+.posts_empty p {
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .blog_header {
+    padding: 32px 16px 24px;
+  }
+  .app_posts,
+  .new_post {
+    padding: 0 16px;
+  }
+}

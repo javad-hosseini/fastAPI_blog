@@ -4,4 +4,25 @@ diagram1.md
 images
 .idea
 blogs_api_mini_project.db
-diagram1.md
+
+# dependencies
+react_UI/node_modules
+react_UI/.pnp
+react_UI/.pnp.js
+
+# testing
+react_UI/coverage
+
+# production
+react_UI/build
+
+# misc
+react_UI/.DS_Store
+react_UI/.env.local
+react_UI/.env.development.local
+react_UI/.env.test.local
+react_UI/.env.production.local
+
+react_UI/npm-debug.log*
+react_UI/yarn-debug.log*
+react_UI/yarn-error.log*
